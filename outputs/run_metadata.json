@@ -1,0 +1,14 @@
+{
+  "cleaning_report": {
+    "raw_rows": 70000,
+    "after_dedup_rows": 69976,
+    "after_bp_filter_rows": 68648,
+    "after_anthro_filter_rows": 68592,
+    "final_rows": 68592,
+    "total_removed": 1408
+  },
+  "train_samples": 54873,
+  "test_samples": 13719,
+  "target_positive_rate_cleaned": 0.4948,
+  "best_model": "Artificial Neural Network"
+}
