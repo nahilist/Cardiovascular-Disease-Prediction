@@ -119,6 +119,9 @@ flowchart LR
 # Run the full training, CV, evaluation, plotting, and prediction demo
 uv run python main.py
 
+# Launch the interactive Streamlit dashboard
+uv run streamlit run app.py
+
 # Run unit tests
 uv run python -m unittest discover -s tests
 ```
